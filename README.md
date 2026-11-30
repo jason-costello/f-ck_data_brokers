@@ -2,6 +2,8 @@
 
 # f*ck_data_brokers.py
 
+> **This is a fork** of [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers). It adds a page that opens in your browser in place of the terminal menu, sends through your own mailbox with the password kept in the macOS Keychain, and reads brokers' replies from your inbox. The broker list and fixes come from upstream, merged in regularly. Everything below is the original README, updated for these changes; the "I" in it is the original author. Report problems with the browser page or inbox reading [here](https://github.com/jason-costello/f-ck_data_brokers/issues), and everything else upstream.
+
 [![Tests](https://github.com/gary23w/f-ck_data_brokers/actions/workflows/tests.yml/badge.svg)](https://github.com/gary23w/f-ck_data_brokers/actions/workflows/tests.yml)
 [![Stars](https://img.shields.io/github/stars/gary23w/f-ck_data_brokers?style=flat)](https://github.com/gary23w/f-ck_data_brokers/stargazers)
 [![Forks](https://img.shields.io/github/forks/gary23w/f-ck_data_brokers?style=flat)](https://github.com/gary23w/f-ck_data_brokers/forks)
